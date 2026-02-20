@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;700;800&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #080c10;
+  --surface: #0d1117;
+  --border: #1e2d3d;
+  --accent: #00e5ff;
+  --accent2: #7fff00;
+  --text: #c9d1d9;
+  --muted: #4a5568;
+  --error: #ff4757;
+  --card: #111827;
+  --glow: 0 0 20px rgba(0, 229, 255, 0.25);
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Space Mono', monospace;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+}
+
+button {
+  font-family: 'Space Mono', monospace;
+}
